@@ -1,0 +1,43 @@
+car-catalog{display:block;max-width:1250px;margin:auto;padding:24px 0 36px;--garage-accent:#a9e5cc}
+.garage-hero{position:relative;isolation:isolate;overflow:hidden;border-radius:12px;background:#182623;min-height:245px;display:flex;align-items:center;border:1px solid #37443d}
+.garage-hero>img{position:absolute;inset:0 0 0 auto;width:68%;height:100%;object-fit:cover;object-position:50% 49%;z-index:-2}
+.garage-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#182623 16%,#182623ee 33%,#18262368 51%,transparent 74%);z-index:-1}
+.garage-intro{width:49%;padding:34px clamp(18px,3vw,44px)}.garage-intro h1,.car-comparison h1{font-size:clamp(35px,4.6vw,64px);line-height:1.08;letter-spacing:-.065em;margin:0 0 12px}
+.garage-intro p{color:#d9e9de;max-width:21em;font-size:clamp(14px,1.3vw,17px)}
+.hero-model{position:absolute;bottom:14px;right:16px;background:#17201de8;border:1px solid #ffffff48;border-radius:20px;padding:5px 13px;font-size:12px;color:white}
+.garage-controls{display:flex;align-items:center;gap:15px;justify-content:space-between;flex-wrap:wrap;margin:22px 0 8px}
+.garage-search{display:flex;align-items:center;gap:10px;border:1px solid #64766c;border-radius:7px;background:#191e1c;padding:8px 13px;flex:1 1 220px;max-width:460px}
+.garage-search>span{font:700 26px/1 Georgia;color:var(--garage-accent)}.garage-search input{background:transparent;border:0;min-width:0;width:100%;font-size:16px}.garage-search:focus-within{outline:2px solid var(--garage-accent)}
+.garage-categories,.tray-slots{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.garage-categories button,.tray-slots button,.car-pick{border:1px solid var(--edge);border-radius:20px;padding:5px 12px;font-size:13px}
+.garage-categories [aria-pressed=true],.car-pick[aria-pressed=true]{color:#13261d;background:var(--garage-accent);border-color:var(--garage-accent)}
+.garage-count{font-size:13px;color:var(--muted);margin:14px 0 10px}
+.garage-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.vehicle-card{border:1px solid var(--edge);background:#1b2120;border-radius:9px;overflow:hidden}
+.vehicle-photo,.car-table th button{display:block;padding:0;width:100%;cursor:zoom-in}.vehicle-photo img,.car-table img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.vehicle-copy{padding:14px 16px 13px}.vehicle-copy>small,.car-dialog-head>span,.car-credit{font-size:12px;color:var(--garage-accent)}
+.vehicle-copy h2{font-size:clamp(20px,2vw,25px);line-height:1.3;margin:4px 0 0}.vehicle-copy h2 button{font-weight:inherit;text-align:left;padding:0}
+.vehicle-model{color:var(--muted);font-size:13px}
+.vehicle-copy dl{margin:13px 0 8px}.vehicle-copy dl>div,.vehicle-actions,.garage-tray,.car-dialog-head{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.vehicle-copy dl>div{border-top:1px solid #363e39;padding:6px 0;font-size:13px}.vehicle-copy dt,.car-detail-facts dt{color:var(--muted)}.vehicle-copy dd{margin:0;text-align:right;font-weight:600}
+.vehicle-actions>button:first-child{font-size:13px;color:var(--garage-accent);padding:4px 0}
+.car-pick:disabled,.car-compare-btn:disabled{cursor:default;opacity:.5}
+.garage-tray{position:sticky;bottom:8px;margin:18px 0 0;padding:10px 17px;border:1px solid #526358;border-radius:9px;background:#17211def;box-shadow:0 3px 17px #0005;z-index:2}
+.garage-tray strong{font-size:15px}.garage-tray strong small{margin-left:6px}.tray-slots{font-size:12px;color:#c1cdc5;margin-top:2px}.tray-slots button{padding:2px 7px;font-size:12px}
+.car-compare-btn{flex:none;background:var(--garage-accent);color:#17291e;border-radius:5px;padding:9px 13px;font-weight:bold}
+.car-dialog{padding:0;width:min(640px,94vw)}.car-dialog-head{padding:9px 16px}.car-dialog-head button{font-size:23px;line-height:1}
+.car-large{width:100%;display:block}.car-credit{display:block;color:var(--muted);margin:6px 18px}
+.car-detail-copy{padding:7px 18px 20px}.car-detail-copy h2{font-size:27px}.car-detail-copy h3{font-size:15px;margin:15px 0 5px}
+.car-detail-facts{margin:14px 0}.car-detail-facts>div{display:grid;grid-template-columns:6em 1fr;gap:10px;border-top:1px solid var(--edge);padding:10px 0}.car-detail-facts dd{margin:0}
+.car-detail-facts p,.car-table p{color:var(--muted);margin-top:4px;font-size:14px;line-height:1.6}
+.car-source{color:var(--garage-accent);font-size:13px;display:block;text-decoration:underline;text-underline-offset:3px;margin:4px 0}
+.car-comparison{max-width:1020px;margin:auto}.car-comparison h1{font-size:clamp(27px,4vw,43px);margin:18px 0 7px}.car-comparison>p{font-size:14px;color:var(--muted)}
+.car-table{table-layout:fixed;width:100%;border-collapse:collapse;margin-top:18px;background:var(--panel)}
+.car-table td,.car-table th{text-align:left;vertical-align:top;border:1px solid #37413c;padding:14px}
+.car-table thead td,.car-table tbody th{width:15%;color:var(--muted);font-size:14px}
+.car-table select{width:100%;margin-bottom:10px;padding:7px;border-radius:4px;background:#262d29}
+.car-table th strong,.car-table th small{display:block}.car-table th strong{margin-top:8px;font-size:20px}.car-table th small{font-size:12px;font-weight:400}.car-table td>b{font-size:17px;color:var(--garage-accent)}
+@media(max-width:900px){.garage-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:570px){car-catalog{padding-top:12px}.garage-hero{min-height:214px;align-items:end}.garage-hero>img{width:100%;object-position:center 46%}.garage-hero:before{background:linear-gradient(0deg,#15201df7,transparent 92%)}.garage-intro{width:78%;padding:14px}.garage-intro h1{font-size:34px}.garage-intro p{font-size:13px}.hero-model{font-size:10px;top:9px;right:9px;bottom:auto}
+.garage-grid{grid-template-columns:1fr}.garage-controls{gap:9px;margin-top:14px}.garage-search{max-width:none}.garage-categories button{padding:4px 10px}.vehicle-copy{padding:12px 14px}
+.car-table td,.car-table th{padding:7px;overflow-wrap:anywhere}.car-table thead td,.car-table tbody th{width:16%;font-size:12px}.car-table td>b,.car-table th strong{font-size:15px}.car-table p,.car-table select,.car-source{font-size:12px}.car-table select{padding:4px 0}.garage-tray{padding:8px}.car-compare-btn{font-size:13px;padding:8px}.car-detail-facts>div{grid-template-columns:5em 1fr}}

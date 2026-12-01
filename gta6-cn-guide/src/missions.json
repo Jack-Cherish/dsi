@@ -1,0 +1,2438 @@
+{
+  "chapters": [
+    {
+      "id": "0",
+      "title": "序幕",
+      "focus": "露西娅的回忆",
+      "summary": "从监狱谈话切进回忆后，操作目标会从离开现场变成返回咖啡馆。走回标记就能进入第一章。",
+      "pins": [
+        "m1"
+      ]
+    },
+    {
+      "id": "1",
+      "title": "第一章",
+      "focus": "接露西娅之前，先把想做的小事做完",
+      "summary": "「风水」后可以取衣、买花和订项链。想留唐尼的左轮，处理他的车之前先查后备箱；接受「游客陷阱」前适合单独留档。",
+      "pins": [
+        "m10",
+        "m21",
+        "m23"
+      ]
+    },
+    {
+      "id": "2",
+      "title": "第二章",
+      "focus": "在盖尔霍恩港安顿下来",
+      "summary": "以旅馆为据点推进：先照顾杰森，找摩西学习登记座驾，再筹房费和搬家资金。「客串护士」和「有药吗？」都要跨几个游戏日。",
+      "pins": [
+        "m28",
+        "m32",
+        "m41"
+      ]
+    },
+    {
+      "id": "3",
+      "title": "第三章",
+      "focus": "在罪恶城组队，逐项做完大案筹备",
+      "summary": "先把公寓和联系人解锁，再并行推进珠宝、车辆与银行的任务。看到「计划」长期挂着时，回任务簿查筹备子项。",
+      "pins": [
+        "m44",
+        "m61",
+        "m64"
+      ]
+    },
+    {
+      "id": "4",
+      "title": "第四章",
+      "focus": "从酒店生活转入机场大案",
+      "summary": "701 套房是本章的新据点。「公务车」能给两名主角各选一辆车；机场行动前会先做行李、安保和餐车的准备。",
+      "pins": [
+        "m74",
+        "m77",
+        "m97"
+      ]
+    },
+    {
+      "id": "5",
+      "title": "第五章",
+      "focus": "结局之前，给自由活动单留一个存档",
+      "summary": "见过亚伯后，正式推进结局需要支付律师费。想回头继续做活动或比较最终选择，可以在「未竟之事」另建存档。",
+      "pins": [
+        "m106",
+        "m107",
+        "m109"
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "id": "m1",
+      "chapter": "0",
+      "title": "序幕",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "从露西娅与辅导员的谈话进入故事。",
+      "url": "https://www.powerpyx.com/gta-6-prologue-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "跟狱警走完监狱段落；回忆开始后，在柜台完成取钱提示。",
+        "逃离搜索范围后等目标切换，再按小地图返回咖啡馆。门口被捕会推进剧情，直接接杰森的章节。"
+      ]
+    },
+    {
+      "id": "m2",
+      "chapter": "1",
+      "title": "垂钓",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "使用杰森前往鹈鹕谷，追查卡尔和唐尼失联的缘由。",
+      "url": "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "到营地寻找被关在棚屋里的唐尼，进去替他解开束缚。",
+        "去水上飞机的路上，留意左侧红白拖车。唐尼会提醒你里面有钱，想完成这个可选目标要在上飞机前拿。",
+        "驾驶水上飞机返回布莱恩码头，在标记附近的水面降落，再滑行进码头。"
+      ]
+    },
+    {
+      "id": "m3",
+      "chapter": "1",
+      "title": "整装待发",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "在当地武装国度领取杰森的新装备。",
+      "url": "https://www.powerpyx.com/gta-6-gear-up-pick-up-another-gun-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "开杰森家门口的车去附近的武装国度，找柜员安德鲁，选一把预算够用的长枪。",
+        "离店会触发遭遇，能平安离开就等电话。如果回到家中，先检查任务簿，本段也可能已结束。"
+      ]
+    },
+    {
+      "id": "m4",
+      "chapter": "1",
+      "title": "避人耳目",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "与卡尔到哈姆雷特，为布莱恩处理欠款。",
+      "url": "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "和卡尔到哈姆雷特的扣车场，在场内找到 Phoenix。",
+        "摆脱追踪后先开去喷漆店，再将车送入布莱恩的车库领钱。",
+        "按界面提示调整帽子和眼镜，到武装国度买套衣服，走完辨识度教学。"
+      ]
+    },
+    {
+      "id": "m5",
+      "chapter": "1",
+      "title": "作坊费用",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "这次收租的目的地是礼品店。",
+      "url": "https://www.powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "到礼品店和柜员交谈，从店内进入后方作坊取得任务物品。",
+        "先给布莱恩打电话，再把货送到他指定的仓库。"
+      ]
+    },
+    {
+      "id": "m6",
+      "chapter": "1",
+      "title": "管道活",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "去找租户曼迪，完成她家中的维修。",
+      "url": "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "跟曼迪进屋，先跟到她指出故障的位置。",
+        "在屋内拿皮搋子，回到水槽触发维修交互。"
+      ]
+    },
+    {
+      "id": "m7",
+      "chapter": "1",
+      "title": "小剐蹭而已",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "把杰森的车送到乔伊经营的维修点。",
+      "url": "https://www.powerpyx.com/gta-6-just-a-scratch-fix-your-car-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "把杰森的车开到乔伊的维修点，按提示看向乔伊。",
+        "在服务菜单先修引擎，再为车身重新喷漆，两项目标都完成后离开。"
+      ]
+    },
+    {
+      "id": "s1-01",
+      "chapter": "1",
+      "title": "拿到雪莉的朗姆酒",
+      "type": "支线",
+      "character": "杰森",
+      "missable": true,
+      "requires": [
+        "m3",
+        "m4",
+        "m5",
+        "m7"
+      ],
+      "note": "接到雪莉的招呼后，替她跑一趟商店并返回交付。开始「游客陷阱」后这条委托会消失。",
+      "url": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+      "cutoff": "m23",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "在雪莉提出要求后去任务标出的商店。",
+        "到柜台询问店员她要的朗姆酒，让对话推进跑腿任务。"
+      ]
+    },
+    {
+      "id": "s1-02",
+      "chapter": "1",
+      "title": "偷走代步车",
+      "type": "支线",
+      "character": "杰森",
+      "missable": true,
+      "requires": [
+        "s1-01"
+      ],
+      "note": "交还朗姆酒后约过一个游戏日，再回雪莉家附近等她招呼。请在开始「游客陷阱」前处理。",
+      "url": "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/",
+      "cutoff": "m23",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "按雪莉的标记找到佩吉的代步车，骑回雪莉家。",
+        "抵达院子后继续把车开进屋里，停在室内目标点。"
+      ]
+    },
+    {
+      "id": "m8",
+      "chapter": "1",
+      "title": "嘿，阿诺德！",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "跟卡尔去寻找一直没回电话的阿诺德。",
+      "url": "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "跟随布莱恩，到酒铺打听阿诺德，再去雷达站搜索。",
+        "发现他后触发追逐；追上时按场景提供的选项作决定。"
+      ]
+    },
+    {
+      "id": "m9",
+      "chapter": "1",
+      "title": "岛屿之梦",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "接下肯顿的委托，在沉船附近完成潜水活动。",
+      "url": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "到海边的「岛屿之梦」找肯顿，开船抵达潜点，在船尾换上黄色潜水装备。",
+        "带三名客人游过海底沟槽，在沉船附近打开装备轮盘，取出金属探测器，按信号变化搜索三件宝物。",
+        "搜索区消失后去找多布斯，抬起困住他的格栅，再护送一行人回船。"
+      ],
+      "extraSource": [
+        "游民星空 · 肯顿的宝藏",
+        "https://www.gamersky.com/handbook/202611/2249963.shtml"
+      ]
+    },
+    {
+      "id": "m10",
+      "chapter": "1",
+      "title": "风水",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "和卡尔布置家里；随后可以替露西娅准备几份礼物。",
+      "url": "https://www.powerpyx.com/gta-6-feng-shui-meet-cal-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "在家坐上沙发，依次调整电视、茶几、沙发和椅子。",
+        "和卡尔玩过两款游戏后留意手机。准备接露西娅之前，可以先买花、取衣服或买项链。"
+      ]
+    },
+    {
+      "id": "s1-03",
+      "chapter": "1",
+      "title": "选购杂货",
+      "type": "支线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [
+        "m10"
+      ],
+      "note": "接露西娅回家之前，在商店任选三件带粉色标记的商品，再送回住处。",
+      "url": "https://www.powerpyx.com/gta-6-pick-up-groceries-walkthrough/",
+      "cutoff": "m11",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "按购物目标采购杂货，把袋子带回家。",
+        "在屋内指定位置放下杂货，确认交货提示消失后再去接人。"
+      ]
+    },
+    {
+      "id": "s1-04",
+      "chapter": "1",
+      "title": "买花",
+      "type": "支线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [
+        "m10"
+      ],
+      "note": "在兰托礁岛南边的花摊订花，任选花束即可。",
+      "url": "https://www.powerpyx.com/gta-6-buy-flowers-walkthrough/",
+      "cutoff": "m11",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "去兰托礁岛南边的花摊。普通花束 10 美元，玫瑰 25 美元。",
+        "选任一花束都能完成。花会送到家里，买完可以继续下一个委托。"
+      ]
+    },
+    {
+      "id": "s1-05",
+      "chapter": "1",
+      "title": "给露西娅买条项链",
+      "type": "支线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [
+        "m10"
+      ],
+      "note": "到理发店旁边的珠宝店，找店员选购露西娅的礼物。",
+      "url": "https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough/",
+      "cutoff": "m11",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "在兰托礁岛南边找珠宝店，就在理发店旁，备好 475 美元。",
+        "到柜台为露西娅定制刻有汤米名字的项链。到了第二章旅馆，她可以拿它作押金。"
+      ]
+    },
+    {
+      "id": "s1-06",
+      "chapter": "1",
+      "title": "剪个头发",
+      "type": "支线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [
+        "m10"
+      ],
+      "note": "到珠宝店隔壁的理发店，与店员互动后选一种造型。",
+      "url": "https://www.powerpyx.com/gta-6-get-the-chop-walkthrough/",
+      "cutoff": "m11",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "到珠宝店旁的理发店，与店员互动并结账换发型。",
+        "想换回原来的发型仍需付费。只为完成委托时，按预算选一次即可。"
+      ]
+    },
+    {
+      "id": "s1-07",
+      "chapter": "1",
+      "title": "拿露西娅的衣服",
+      "type": "支线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [
+        "m10"
+      ],
+      "note": "留意安迪的来电，再去海牛之息酒吧拿衣服。",
+      "url": "https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough/",
+      "cutoff": "m11",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "接到安迪的陌生来电后，去兰托礁岛北边找酒保，按他的指引和安迪说话。",
+        "跟她到车旁拿衣袋，放进自己车的后备箱并关好。去监狱接露西娅时把这辆车开上。"
+      ]
+    },
+    {
+      "id": "s1-08",
+      "chapter": "1",
+      "title": "钓一条更大的鱼",
+      "type": "支线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "接受卡尔的挑战，目标是一条超过 2 磅的红绿灯鹦嘴鱼。",
+      "url": "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "「风水」之后查看卡尔的短信，坐船到甘比特湾指定水域，先抛锚。",
+        "用小型海水拟饵钓鹦嘴鱼，目标是超过 2 磅。钓到后按提示把成果发给卡尔。"
+      ]
+    },
+    {
+      "id": "m11",
+      "chapter": "1",
+      "title": "回家",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "到监狱门口迎接露西娅出狱。",
+      "url": "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "接到电话后开车去监狱接露西娅。如果替她拿过衣服，记得带上装衣服的车。",
+        "到锈锚酒吧向酒保点两杯饮料，再去找露西娅和朋友，依提示跳舞、找马蒂亚打台球。",
+        "处理完酒吧插曲后跟着露西娅走，等场景结束。"
+      ]
+    },
+    {
+      "id": "m12",
+      "chapter": "1",
+      "title": "给唐尼擦屁股",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "去钓点附近检查包裹信号。",
+      "url": "https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "到搜索区找到包裹并检查，检查结果会把下一处目标指向棚屋。",
+        "进棚屋找到任务货物，最后送到唐尼的拖车。"
+      ]
+    },
+    {
+      "id": "m13",
+      "chapter": "1",
+      "title": "元交",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "到全福银行和露西娅会合，办理账户。",
+      "url": "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "在全福银行询问开户，随后和经理交谈。",
+        "打开手机的元交应用，把钱从个人账户转进家庭储蓄，完成账户教学。"
+      ]
+    },
+    {
+      "id": "m14",
+      "chapter": "1",
+      "title": "如梦方醒",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "去码头见布莱恩，这次露西娅也会同行。",
+      "url": "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "在码头跟布莱恩走，用清洗设备把船弄干净，再去开水上飞机。",
+        "飞到山猫湾按标记降落，依次处理水上的投放点。",
+        "回到码头把货搬进棚屋，再去露西娅身边完成最后一段。"
+      ]
+    },
+    {
+      "id": "s1-09",
+      "chapter": "1",
+      "title": "与露西娅一起冥想",
+      "type": "支线",
+      "character": "杰森",
+      "missable": true,
+      "requires": [
+        "m14"
+      ],
+      "note": "在家附近留意露西娅的冥想邀请。章节任务表将本次相遇列为可错过。",
+      "url": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "「如梦方醒」之后，早晨在杰森家留意阳台上的露西娅。",
+        "用杰森回应她一起冥想的邀请，跟随屏幕上的节奏提示完成这次相遇。"
+      ],
+      "extraSource": [
+        "第一章实况 · 10:29 冥想",
+        "https://www.youtube.com/watch?v=dTXD4m4qomY&t=629s"
+      ]
+    },
+    {
+      "id": "s1-10",
+      "chapter": "1",
+      "title": "找到丢失货物",
+      "type": "支线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [
+        "m14"
+      ],
+      "note": "接听电话后，按信号依次搜索四片区域。",
+      "url": "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "按任务标出的区域寻找货物，检查休闲区和烧毁的房屋。",
+        "接着查鹈鹕谷和索普探险区。每次先确认当前区域的目标已更新，再转去下一个。"
+      ]
+    },
+    {
+      "id": "m15",
+      "chapter": "1",
+      "title": "把现金存进元交",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "在 ATM 为元交账户办理一次现金存款。",
+      "url": "https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "打开元交的 ATM 查找器，设置最近一台为目的地；这个目标本身没有独立地图标记。",
+        "在机器上把随身现金存入账户。和「为将来存钱」的家庭储蓄档位分开核对。"
+      ]
+    },
+    {
+      "id": "m16",
+      "chapter": "1",
+      "title": "为将来存钱",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "留意家庭存款目标，达标后查看新增账户福利。",
+      "url": "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "打开元交查看家庭储蓄余额，在 5,000 和 10,000 美元先后查看新档位。",
+        "其余档位依次为 10 万、50 万、100 万和 200 万美元。这是跨章节目标，可以边推进剧情边存。"
+      ]
+    },
+    {
+      "id": "m17",
+      "chapter": "1",
+      "title": "自在一日",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "在锈锚和卡特、马蒂亚见面。",
+      "url": "https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "和朋友会合后开快艇登游艇，参加水上摩托比赛和甲板小游戏。",
+        "找到马蒂亚后跟上他去汽车旅馆。夜间段落切回露西娅，跳舞后找到杰森。"
+      ]
+    },
+    {
+      "id": "s1-11",
+      "chapter": "1",
+      "title": "收工",
+      "type": "支线",
+      "character": "杰森",
+      "missable": true,
+      "requires": [
+        "m17"
+      ],
+      "note": "白天接到露西娅的来电时要答应接她，并在游戏时间下午四点前赶到。",
+      "url": "https://www.powerpyx.com/gta-6-clock-out-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "「自在一日」后留意露西娅提前下班的电话，通话中选接受。",
+        "游戏时间下午四点前到兰托礁岛社区中心接她，开车送她回家。"
+      ]
+    },
+    {
+      "id": "m18",
+      "chapter": "1",
+      "title": "朗朗晴空",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "根据布莱恩的安排与唐尼一起出发。",
+      "url": "https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "到码头见布莱恩，把飞机滑入水里起飞，跟上皮特的飞机并护送到跑道。",
+        "去下一处机场跟唐尼观察交易；找到唐尼后和他一起撤离。",
+        "交通工具会在结尾切换，按新目标换摩托追上他，再登机。"
+      ]
+    },
+    {
+      "id": "m19",
+      "chapter": "1",
+      "title": "组建新生活",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "和露西娅一起收拾新家。",
+      "url": "https://www.powerpyx.com/gta-6-building-a-life-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "在家帮露西娅组装茶几，跟随组装交互。",
+        "走到玻璃桌板旁将它抬起，配合她把桌面装好。"
+      ]
+    },
+    {
+      "id": "s1-12",
+      "chapter": "1",
+      "title": "铃铛敲起来！",
+      "type": "支线",
+      "character": "杰森",
+      "missable": true,
+      "requires": [],
+      "note": "收到卡尔邀请后去锈锚酒吧，陪他度过这一晚。",
+      "url": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "收到卡尔约喝酒的短信后，去锈锚酒吧找他。",
+        "参与酒吧里的活动，再跟随送卡尔回家的目标。想做这段可选相遇，先处理邀约再推主线。"
+      ],
+      "extraSource": [
+        "锈锚酒吧支线详解",
+        "https://cutscenewire.com/games/gta-6/walkthrough/gta-6-ring-the-bell-mission-walkthrough/"
+      ]
+    },
+    {
+      "id": "m20",
+      "chapter": "1",
+      "title": "沼泽困境",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "从码头跟布莱恩出发，会见翠鸟帮。",
+      "url": "https://www.powerpyx.com/gta-6-swamped-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "跟布莱恩前往翠鸟帮营地，剧情变化后跟紧他，目标会改为撤到洛里的位置。",
+        "抵达直升机后上机，再按救援提示接回洛里。唐尼的遭遇是剧情固定节点。"
+      ],
+      "extraSource": [
+        "GamesRadar+ · 唐尼的剧情结果",
+        "https://www.gamesradar.com/games/grand-theft-auto/gta-6-save-donnie/"
+      ]
+    },
+    {
+      "id": "m21",
+      "chapter": "1",
+      "title": "消失的老唐",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "前往兰托礁岛整理唐尼留下的拖车。",
+      "url": "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "在拖车里找唐尼的包，把他的东西收好装车。",
+        "离开兰托礁岛前检查后备箱。若想留唐尼的左轮，要在最终处理车辆之前取走。"
+      ],
+      "extraSource": [
+        "Ludens · 第一章易漏物品",
+        "https://www.ludens.com.tw/gta-6-chapter-1-walkthrough/"
+      ]
+    },
+    {
+      "id": "s1-13",
+      "chapter": "1",
+      "title": "唐尼的丢失货物",
+      "type": "支线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "唐尼沉船所在的海域留有货物，可去海盗礁岛外寻找。",
+      "url": "https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "乘船到兰托礁岛北方海域，在粉色搜索圈的东南方下潜。",
+        "找到海床上的沉船，打开船尾隔舱取包；可带去布莱恩的交付点兑换 1,200 美元。"
+      ]
+    },
+    {
+      "id": "m22",
+      "chapter": "1",
+      "title": "渔过天晴",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "到卡尔那儿看看他近来的状态。",
+      "url": "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "先在酒铺买一组六罐装饮料，到卡尔家找他。开船到钓点，钓到鱼再返航。",
+        "把船停回他家的码头，在烤架完成做鱼交互，最后与露西娅回家。"
+      ]
+    },
+    {
+      "id": "m23",
+      "chapter": "1",
+      "title": "游客陷阱",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "第一章的重要分界。在接受马蒂亚的邀约前，先检查雪莉等未做的委托。",
+      "url": "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "接受马蒂亚的邀约前检查尚未完成的本章委托，并另存一档。",
+        "在游客中心从储物柜拿包，返回车旁后跟随警员推进剧情。",
+        "切换角色时照顾好杰森，沿指定路线撤到开阔水域，最后去卡尔家。"
+      ]
+    },
+    {
+      "id": "m24",
+      "chapter": "1",
+      "title": "甜蜜的家",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "露西娅需要在离开小镇前回家取东西。",
+      "url": "https://www.powerpyx.com/gta-6-home-sweet-home-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "露西娅回屋后先取杰森藏起来的东西。",
+        "在屋内事件发生后立即跟随逃离目标，离开地图搜索区便衔接医院段落。"
+      ]
+    },
+    {
+      "id": "m25",
+      "chapter": "1",
+      "title": "出院时间",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "前往罪恶城医院，完成第一章的最后一段。",
+      "url": "https://www.powerpyx.com/gta-6-discharge-time-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542.shtml",
+      "steps": [
+        "从医院楼梯上二层，沿地面粉色线穿过左侧的门，杰森在 203 病房。",
+        "推轮椅离开。两人暂时分开后，按杰森的交互提示爬到武器旁，等露西娅开车接应。",
+        "进入救护车后留意车尾追逐段；醒来时人在汽车旅馆，第二章已经开始。"
+      ],
+      "extraSource": [
+        "抖音 · 出院时间实况",
+        "https://www.douyin.com/video/7711269641984740617"
+      ]
+    },
+    {
+      "id": "m26",
+      "chapter": "2",
+      "title": "包中何物？",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "回到汽车旅馆，和杰森一起查看包里的东西。",
+      "url": "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "用露西娅检查包里的人像，把人像翻过来看底下的便条。",
+        "再检查硬盘，完成两件物品的互动后离开查看界面。"
+      ]
+    },
+    {
+      "id": "m27",
+      "chapter": "2",
+      "title": "追击救护车",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "汽车旅馆附近还留着医院的车辆，跟随任务标记处理。",
+      "url": "https://www.powerpyx.com/gta-6-ambulance-chaser-move-the-ambulance-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "在旅馆外跟住救护车，按目标将它拦下。",
+        "继续完成处理车辆的目标，直到任务结束。"
+      ]
+    },
+    {
+      "id": "m28",
+      "chapter": "2",
+      "title": "客串护士",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "定期回旅馆查看杰森的恢复情况。",
+      "url": "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "这一项会挂在任务簿里好几天。每天结束前回星光汽车旅馆看看杰森。",
+        "其他时间照常推进露西娅的任务。「早餐行动」之后再检查这一项的状态。"
+      ]
+    },
+    {
+      "id": "m29",
+      "chapter": "2",
+      "title": "过夜费用",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "在旅馆前台询问房费。",
+      "url": "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "出客房左转进接待处，找经理琳达谈房费。",
+        "若第一章买了项链，露西娅会把它交给琳达抵押；没买就按当场出现的付款条件处理。"
+      ]
+    },
+    {
+      "id": "m30",
+      "chapter": "2",
+      "title": "初来乍到",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "从旅馆出门，到附近的便利店采购。",
+      "url": "https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "过街去加油站的 Alpha 便利店，按购物标记从货架拿齐八件用品。",
+        "拿起时已扣款，不用再排队结账。集齐后回旅馆房间。"
+      ]
+    },
+    {
+      "id": "m31",
+      "chapter": "2",
+      "title": "姐妹出游",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "在汽车旅馆附近打听杰森需要的药品。",
+      "url": "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "在旅馆打听止痛药，到 10 号房找维吉，把药送回杰森身边。",
+        "再去找维吉，乘她的车进镇；跟着新标记经过邓克的拖车、船厂和洗车场。",
+        "找到邓克后回维吉的车上，把他送回拖车处收尾。"
+      ]
+    },
+    {
+      "id": "s2-01",
+      "chapter": "2",
+      "title": "买把枪",
+      "type": "支线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [
+        "m31"
+      ],
+      "note": "查看盖尔霍恩港的装备商店，也可到武器柜检查已有装备。",
+      "url": "https://www.powerpyx.com/gta-6-pick-up-a-gun-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "在「姐妹出游」期间留意附加的取枪提示。",
+        "想完成可选目标时先去取枪，再继续当前主线。"
+      ]
+    },
+    {
+      "id": "m32",
+      "chapter": "2",
+      "title": "摩西",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "带一辆低调的车前往维吉介绍的修车厂。",
+      "url": "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "带车去摩西的修车厂。跟着他，用手机扫描几辆车查看信息，再完成指定车辆的交互教学。",
+        "回厂后将符合条件的车登记为自己的座驾，首次登记免费。"
+      ],
+      "extraSource": [
+        "GTA Base · 车辆登记机制",
+        "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles"
+      ]
+    },
+    {
+      "id": "m33",
+      "chapter": "2",
+      "title": "新造型",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "前往珍珠屋，替露西娅换发型。",
+      "url": "https://www.powerpyx.com/gta-6-new-look-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "到珍珠屋理发店和店员说话。",
+        "进入造型菜单选新发型，确认付款后检查目标是否完成。"
+      ]
+    },
+    {
+      "id": "m34",
+      "chapter": "2",
+      "title": "我这身怎么样？",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "替露西娅挑衣服，超值天地也是购买地点之一。",
+      "url": "https://www.powerpyx.com/gta-6-how-do-i-look-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "让露西娅到服装店分别找上衣和裤子的货架。",
+        "两类衣物都要购买；只换上衣不会完成本任务。"
+      ]
+    },
+    {
+      "id": "m35",
+      "chapter": "2",
+      "title": "有药吗？",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "留意邓克关于药品的来电。",
+      "url": "https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "把它留在任务簿里，先做其他可用的主线，过几个游戏日注意邓克的来电。",
+        "第一次电话后仍有一段等待，接到后续联络才会开启下一段找药任务。"
+      ]
+    },
+    {
+      "id": "m36",
+      "chapter": "2",
+      "title": "代步座驾",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "去找摩西，了解他要收回的攀登者。",
+      "url": "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "查看摩西发来的照片，在搜索区中央找白色的 1982 年款攀登者。",
+        "认不准时用手机扫描对车型。把车送到盖尔霍恩港的摩西车库，之后可查看地产应用里的车库。"
+      ],
+      "extraSource": [
+        "游民星空 · 车库解锁与价格",
+        "https://www.gamersky.com/handbook/202611/2251478.shtml"
+      ]
+    },
+    {
+      "id": "m37",
+      "chapter": "2",
+      "title": "欠缴房费",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "去旅馆前台处理拖欠的房费。",
+      "url": "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "先通过其他委托凑齐 900 美元。已经认识摩西时，也可以做他的车辆交付。",
+        "回星光汽车旅馆前台找琳达交房费。"
+      ]
+    },
+    {
+      "id": "m38",
+      "chapter": "2",
+      "title": "稳操“邓”券",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "到邓克的拖车找他，继续查找止痛药。",
+      "url": "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "跟邓克去码头，再到办公室。离开园区后先摆脱追兵，再接比尔医生。",
+        "到会合点找到邓克，将他送回拖车。"
+      ]
+    },
+    {
+      "id": "m39",
+      "chapter": "2",
+      "title": "早餐行动",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "返回旅馆查看杰森。",
+      "url": "https://www.powerpyx.com/gta-6-breakfast-run-check-on-jason-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "到汉克华夫饼店开始双人行动，按任务顺序完成餐馆、酒铺和旧衣店三处目标。",
+        "上车后等搜索状态解除，检查「客串护士」等旅馆事项是否已结算。"
+      ]
+    },
+    {
+      "id": "m40",
+      "chapter": "2",
+      "title": "咖啡小憩",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "两位主角一起喝咖啡，商量迁居。在此之后可以接到几条当地委托。",
+      "url": "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "和露西娅去旅馆厨房，买一杯咖啡后回车旁。",
+        "按住手柄方向键右呼出同伴交互，完成双人出行教学。"
+      ]
+    },
+    {
+      "id": "s2-02",
+      "chapter": "2",
+      "title": "嗨土",
+      "type": "支线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [
+        "m40"
+      ],
+      "note": "拜访泥地俱乐部，把比赛当成迁居前的可选筹款活动。",
+      "url": "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "先在摊位买合适的衣服，到租赁点租一辆比赛用车。",
+        "找组织者报名，和比利队伍的成员比完并获胜。"
+      ]
+    },
+    {
+      "id": "s2-03",
+      "chapter": "2",
+      "title": "拧油门，打砸抢",
+      "type": "支线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [
+        "s2-02"
+      ],
+      "note": "参加泥地俱乐部的活动后，等比利发消息再去会合。",
+      "url": "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "上越野摩托跟紧比利，任务车停下后去事故点与车尾任务标记互动。",
+        "完成现场事件后回到比利身边，跟他走完撤离路线。"
+      ]
+    },
+    {
+      "id": "s2-04",
+      "chapter": "2",
+      "title": "袭击艾弗里当铺",
+      "type": "支线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [
+        "m40"
+      ],
+      "note": "查看「咖啡小憩」后出现的当铺任务标记。",
+      "url": "https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "选择艾弗里当铺的游戏内目标，带走任务要求的货物。",
+        "撤离并摆脱通缉。想把袋中货值变成现金，还要交给收货人。"
+      ]
+    },
+    {
+      "id": "s2-05",
+      "chapter": "2",
+      "title": "洗劫王牌保龄球",
+      "type": "支线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [
+        "m40"
+      ],
+      "note": "查看「咖啡小憩」后出现的保龄球馆线索。",
+      "url": "https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "跟随标记进入王牌保龄球所在园区，完成场内的取货目标。",
+        "当提示转为离开园区时，从标记范围撤出结算。"
+      ]
+    },
+    {
+      "id": "s2-06",
+      "chapter": "2",
+      "title": "扣押车辆",
+      "type": "支线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [
+        "m40"
+      ],
+      "note": "在任务栏检查车辆被扣押的通知，找回露西娅的车。",
+      "url": "https://www.powerpyx.com/gta-6-impounded-vehicle-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "查看露西娅私人载具在扣车场的标记，进场找到自己的车。",
+        "驾驶这辆车离开扣车场，回到正常自由行驶状态。"
+      ]
+    },
+    {
+      "id": "m41",
+      "chapter": "2",
+      "title": "为迁居罪恶城做准备",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "迁居前的筹款目标为 15,000 美元。",
+      "url": "https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "以双人行动积累至少 15,000 美元，其间可以做已经出现的委托。",
+        "达标后检查任务簿里还有没有必做事项；完成后等旅馆房间出现「退房」标记。"
+      ]
+    },
+    {
+      "id": "m42",
+      "chapter": "2",
+      "title": "偷欢快感",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "维吉带来一份会分成的工作。",
+      "url": "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "在 Delights 找到通往后台的路线，舞台邀请有接受和放弃两种走法。",
+        "看完表演按提示去保险箱，离开场所后摆脱摩托追逐，最后找维吉会合。"
+      ]
+    },
+    {
+      "id": "m43",
+      "chapter": "2",
+      "title": "退房",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "离开旅馆前整理未完成事项。接下来要前往罪恶城。",
+      "url": "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_2.shtml",
+      "steps": [
+        "和露西娅重新会合，跟随逃离旅馆的路线。",
+        "角色切换后跟紧杰森，在跳向汽车的提示出现时行动，乘车离开本章。"
+      ]
+    },
+    {
+      "id": "m44",
+      "chapter": "3",
+      "title": "罪恶城欢迎您",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "刚抵达罪恶城时先联系德雷奎恩。",
+      "url": "https://www.powerpyx.com/gta-6-welcome-to-vice-city-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "去红心杰克俱乐部，从正门走到后场，按提示和舞台互动。",
+        "准备好后找德雷奎恩，再开车去新公寓，把车停在指定位置后上楼。"
+      ]
+    },
+    {
+      "id": "m45",
+      "chapter": "3",
+      "title": "罪犯之选",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "跟德雷奎恩出门，完成波比安排的工作。",
+      "url": "https://www.powerpyx.com/gta-6-dealers-choice-go-see-drequan-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "开车到取货点，先选择要带的货，再去交易地点。",
+        "拿到钱后处理场景冲突，最后送德雷奎恩去南区。"
+      ]
+    },
+    {
+      "id": "m46",
+      "chapter": "3",
+      "title": "再会赫德",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "与布莱恩和洛莉一起赴约。",
+      "url": "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "去餐厅的吧台见布莱恩，到面包车后方打开车门。",
+        "在码头逐排寻找 Scoop 货柜，从指定货柜取出任务车。",
+        "开车摆脱追踪，再把车送入仓库。"
+      ]
+    },
+    {
+      "id": "m47",
+      "chapter": "3",
+      "title": "来路不明",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "带上雕像，找古董店的卡普里鉴定。",
+      "url": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "先去古董店。调查期间可以和同伴逛卡普里，也可致电哈利法克斯询问雕像。",
+        "下次目标开放后，从窗户进店给杰森开门，找到雕像，再去旅馆搜寻哈利法克斯。",
+        "回去找伊芙琳，按线索前往玛丽亚姆家。追上目标后给杰森打电话。"
+      ]
+    },
+    {
+      "id": "m48",
+      "chapter": "3",
+      "title": "老妈最懂",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "露西娅去拜访母亲，了解她的新公司。",
+      "url": "https://www.powerpyx.com/gta-6-mami-knows-best-catch-up-with-mia-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "到房子跟随米娅，看完屋内后到前院清理杂物，帮她搬床垫。",
+        "按剧情救下米娅，完成挖掘机互动，然后开她的车回办公室。"
+      ]
+    },
+    {
+      "id": "s3-01",
+      "chapter": "3",
+      "title": "获取座驾",
+      "type": "支线",
+      "character": "未标明",
+      "missable": false,
+      "requires": [
+        "m45"
+      ],
+      "note": "从地图上的剧情任务列表查看这项委托；它没有专属的固定起点。",
+      "url": "https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "已有喜欢的车时，开进喷漆店，在服务里选登记。",
+        "如果原来的私人座驾已被扣，另一路线是按扣车场标记把它取回。"
+      ]
+    },
+    {
+      "id": "m49",
+      "chapter": "3",
+      "title": "泰龙",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "找泰龙商谈工作。",
+      "url": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "第三章切到杰森，前往拉佩尔的 Imperial Plaza，找泰龙谈工作。",
+        "听完关于查尔斯的线索，再查看后续「过来，小猫咪」任务。"
+      ],
+      "extraSource": [
+        "VGC · 泰龙在哪里",
+        "https://www.videogameschronicle.com//guide/gta-6-tyrone-mission-walkthrough-where-to-find-tyrone/"
+      ]
+    },
+    {
+      "id": "m50",
+      "chapter": "3",
+      "title": "过来，小猫咪",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "从查尔斯的线索追查喵砂的来历。",
+      "url": "https://www.powerpyx.com/gta-6-here-kitty-kitty-speak-with-tyrone-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "先去查尔斯的公寓打听去向，再到拉佩尔营地找人。",
+        "追上查尔斯后完成搜身交互，拿到这段调查需要的线索。"
+      ]
+    },
+    {
+      "id": "m51",
+      "chapter": "3",
+      "title": "给洛瑞娜转钱",
+      "type": "主线",
+      "character": "未标明",
+      "missable": false,
+      "requires": [],
+      "note": "给洛瑞娜办理第一笔转账。",
+      "url": "https://www.powerpyx.com/gta-6-send-money-to-lorena-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "「老妈最懂」后用露西娅接洛瑞娜的电话。该目标在任务簿里，没有固定目的地。",
+        "打开元交，从活期账户给洛瑞娜转 5,000 美元。"
+      ]
+    },
+    {
+      "id": "m52",
+      "chapter": "3",
+      "title": "车辆服务",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "露西娅接下拉乌尔的车辆委托。",
+      "url": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "在拆车场寻找 Schafter V12，核对车型后开走。",
+        "脱离搜索区，把车送到 Leonida Auto World。"
+      ]
+    },
+    {
+      "id": "m53",
+      "chapter": "3",
+      "title": "继续给洛瑞娜转钱",
+      "type": "主线",
+      "character": "未标明",
+      "missable": false,
+      "requires": [],
+      "note": "按剧情提示继续向洛瑞娜汇款。",
+      "url": "https://www.powerpyx.com/gta-6-send-more-money-to-lorena-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "第一次汇款后过几个游戏日，留意洛瑞娜发来的照片。",
+        "重新打开元交给她汇 5,000 美元，再留意她后续的电话。"
+      ]
+    },
+    {
+      "id": "m54",
+      "chapter": "3",
+      "title": "聚光灯下",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "两位主角和德雷奎恩去看美金多姿的演出。",
+      "url": "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "先到后台找 Dimez，再去停车场跟罗克西，到餐馆点餐并搭车去派对。",
+        "屋内先找到罗克西，按目标引开门口的 Jacki；停电后跟罗克西离开。"
+      ]
+    },
+    {
+      "id": "m55",
+      "chapter": "3",
+      "title": "波比时间",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "载着波比在罪恶城兜风。",
+      "url": "https://www.powerpyx.com/gta-6-boobie-time-talk-to-boobie-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "坐波比的车去取货点和俱乐部，取回装钱的袋子再回车旁。",
+        "换回自己的车，前往烟店并进店触发下一场景。"
+      ]
+    },
+    {
+      "id": "m56",
+      "chapter": "3",
+      "title": "亚斯马尼的珠宝差事",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "亚斯马尼派发一系列珠宝店差事。",
+      "url": "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "按任务簿依次处理 Casa De Empeno、Richardson Jewelry 和 Donovan Banks 三家店。",
+        "每做完一处先核对任务勾选，再导航到仍未完成的一处。"
+      ]
+    },
+    {
+      "id": "m57",
+      "chapter": "3",
+      "title": "第一印象",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "赴约与拉乌尔初次见面。",
+      "url": "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "开车到会面地点，完成现场事件后前往里亚尔托群岛。",
+        "在停车场换乘面包车，最后把劳尔送到交接点。"
+      ]
+    },
+    {
+      "id": "m58",
+      "chapter": "3",
+      "title": "逮个正着",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "赶回去处理入室事件。",
+      "url": "https://www.powerpyx.com/gta-6-caught-slipping-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "按提示追上小偷，停下后检查他的包。任务会再次出现追逐和搜包目标。",
+        "搜完后前往 Big House Storage，到仓库跟着杰森走。"
+      ]
+    },
+    {
+      "id": "m59",
+      "chapter": "3",
+      "title": "穿城而过",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "留意双主角线索，杰森要和卡里姆碰面。",
+      "url": "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "沿岸跟船，到下一个车站搭地铁继续追踪。",
+        "追上目标后登船，按紧急停止按钮，再完成船上的防守场景。"
+      ]
+    },
+    {
+      "id": "m60",
+      "chapter": "3",
+      "title": "能力评估",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "到拉乌尔的基地，认识他的团队。",
+      "url": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "规划室先找安德里娅选面具，再从卡里姆处领任务道具。",
+        "按顺序去三家全福银行，各处的同伴指令不同，第二家需要先让搭档在外等。",
+        "完成三处后甩掉通缉，回公寓应门。"
+      ]
+    },
+    {
+      "id": "m61",
+      "chapter": "3",
+      "title": "克隆钥匙，赚点票子",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "兰迪的这一单与佐鲁索有关。",
+      "url": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "安装任务应用，在搜索区找 Zorrusso，确认型号后完成游戏内钥匙交互。",
+        "开去兰迪展厅时看小地图上方的追踪条，进展厅范围后图标会变灰。",
+        "从停车场绕到车库门交车，再跟兰迪看愿望清单。车况会影响本次收入。"
+      ]
+    },
+    {
+      "id": "s3-02",
+      "chapter": "3",
+      "title": "与亚戈竞速",
+      "type": "支线",
+      "character": "杰森",
+      "missable": true,
+      "requires": [
+        "yago-mentor"
+      ],
+      "note": "指导亚戈后，经过数个游戏日会收到邀约。用杰森在限时标记消失前赴约。",
+      "url": "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "接受与亚戈竞速的邀请，到起跑位置等待发车。",
+        "沿检查点持续跑完全程，穿过终点后再离开。"
+      ]
+    },
+    {
+      "id": "m62",
+      "chapter": "3",
+      "title": "无疆国家银行",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "为银行相关剧情做准备。",
+      "url": "https://www.powerpyx.com/gta-6-sinfrontera-national-bank-scope-out-the-bank-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "进银行后先跟杰森走，留意现场出现的安保观察目标。",
+        "完成勘察再过去和劳尔会合。"
+      ]
+    },
+    {
+      "id": "m63",
+      "chapter": "3",
+      "title": "安保专家",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "前往会见能协助团队的安保专家。",
+      "url": "https://www.powerpyx.com/gta-6-security-expert-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "开到搜索点停车，下车找到妮可，再回到可以接她的位置。",
+        "带她离开现场，安全后将她送回规划室。"
+      ]
+    },
+    {
+      "id": "m64",
+      "chapter": "3",
+      "title": "计划",
+      "type": "主线",
+      "character": "未标明",
+      "missable": false,
+      "requires": [],
+      "note": "查看拉乌尔的计划和下一轮筹备目标。",
+      "url": "https://www.powerpyx.com/gta-6-heist-planning-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "打开任务簿查看本次大案的筹备线，逐项完成已开放的工作。",
+        "准备好后留意劳尔的联络。开始第三章的大案时，这个总目标会自动结算。"
+      ]
+    },
+    {
+      "id": "m65",
+      "chapter": "3",
+      "title": "不飙车毋宁死",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "和德雷奎恩会合，协助他的行动。",
+      "url": "https://www.powerpyx.com/gta-6-ride-or-die-meet-drequan-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "去 Eris 店找 DWNPLY 的鞋，带回交给德雷奎恩，跟他进 VIP 区。",
+        "把鞋交给本人，再按任务提示取钥匙，到停车场找对应的车。",
+        "把车开去改装店，随后驾驶它完成撤离。"
+      ]
+    },
+    {
+      "id": "m66",
+      "chapter": "3",
+      "title": "公司财产",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "两位主角去找布莱恩，帮忙运一批货。",
+      "url": "https://www.powerpyx.com/gta-6-company-property-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "跟布莱恩到机场，把标记的装备箱搬到货车。",
+        "跟皮特撤离，在飞行段保护货物；返回规划室附近后完成降落。"
+      ]
+    },
+    {
+      "id": "m67",
+      "chapter": "3",
+      "title": "缺失的一环",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "露西娅从安德莉娅处获得新线索。",
+      "url": "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "跟安德里娅前进，与她确认后进房间找到蒙蒂。",
+        "与同伴把人带到下一处场景，在指定位置与露西娅会合。",
+        "按界面升降提示推进对话，出现决定时选择如何处理蒙蒂。"
+      ]
+    },
+    {
+      "id": "m68",
+      "chapter": "3",
+      "title": "芝麻开门",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "找到练习用的保险箱，完成教学。",
+      "url": "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "到吉尔的宅邸跟助理去片场，按拍摄指令完成泳池边的表演。",
+        "进办公室搜索，打开窗户并与保险箱的任务点互动。",
+        "把保险箱交给费利佩，留在现场完成练习。"
+      ]
+    },
+    {
+      "id": "m69",
+      "chapter": "3",
+      "title": "脏病传播",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "跟着露西娅参与音乐视频拍摄。",
+      "url": "https://www.powerpyx.com/gta-6-cooties-shoot-the-music-video-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "先按导演的游戏内提示完成音乐视频拍摄。",
+        "驾 DWNPLY 的车撤离，把车带回录音室。"
+      ]
+    },
+    {
+      "id": "m70",
+      "chapter": "3",
+      "title": "南雷奥奈达地产",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "露西娅再度拜访米娅，继续地产相关剧情。",
+      "url": "https://www.powerpyx.com/gta-6-south-leonida-real-estate-meet-mia-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "去指定房产找米娅，外出后跟车，到楼内继续找她。",
+        "一起查看后续房产，出现保护目标时找维珀，最后回到米娅身边。"
+      ]
+    },
+    {
+      "id": "s3-03",
+      "chapter": "3",
+      "title": "接上雪娜",
+      "type": "支线",
+      "character": "露西娅",
+      "missable": true,
+      "requires": [],
+      "note": "切换露西娅并留意哈姆雷特附近的短信。不同攻略对章次记录有差异，以游戏中的来信为准。",
+      "url": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "用露西娅在哈姆雷特附近活动，收到狱友雪娜的消息后去监狱门口接她。目录对所属章节有分歧，实测攻略记为第四章「请个律师」之后。",
+        "送她去南区男友家，跟她进屋；离开前留意是否要和她分袋中所得。"
+      ],
+      "extraSource": [
+        "PowerPyx · 接雪娜实测流程",
+        "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/"
+      ]
+    },
+    {
+      "id": "m71",
+      "chapter": "3",
+      "title": "暗中悄炸",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "完成团队交付的准备任务。",
+      "url": "https://www.powerpyx.com/gta-6-hidden-charges-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "上面包车去任务车库，停进指定车位后查看三个分散的任务标记。",
+        "依次完成东、南、西三座通信塔的游戏交互。逐一核对任务簿，避免漏掉最后一处。"
+      ],
+      "extraSource": [
+        "抖音 · 暗中悄炸实况",
+        "https://www.douyin.com/video/7712691862745681190"
+      ]
+    },
+    {
+      "id": "m72",
+      "chapter": "3",
+      "title": "砖家楼",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "回去替波比办事。",
+      "url": "https://www.powerpyx.com/gta-6-bricked-up-return-to-the-apartment-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "去 Venture Apartments，把车停在楼外指定区域，在大堂打听雷蒙德。",
+        "离开公寓时按提示帮助露西娅，开车接上杰森。摆脱通缉后去红心杰克。"
+      ]
+    },
+    {
+      "id": "m73",
+      "chapter": "3",
+      "title": "犯罪集团",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "筹备完成后，加入团队的银行行动。",
+      "url": "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_3.shtml",
+      "steps": [
+        "开到通信塔附近停车，再到银行。进门后等卡里姆的信号，跟随楼层标记去屋顶。",
+        "守住备用终端，等金库可互动后装袋，与劳尔会合。",
+        "后半段从地下室走到装卸区，按提示协助妮可。出口与进来时的路线不同。"
+      ]
+    },
+    {
+      "id": "m74",
+      "chapter": "4",
+      "title": "大洋海滩",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "两位主角在大洋海滩安顿下来。",
+      "url": "https://www.powerpyx.com/gta-6-ocean-beach-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "进入 Y 酒店与瓦伦蒂娜见面，跟她搭电梯到七楼。",
+        "进入 701 套房，先看衣柜，再到阳台与露西娅会合。"
+      ],
+      "extraSource": [
+        "抖音 · 大洋海滩实况",
+        "https://www.douyin.com/video/7712710139412843786"
+      ]
+    },
+    {
+      "id": "m75",
+      "chapter": "4",
+      "title": "恍若隔世",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "这一段从露西娅的记忆展开。",
+      "url": "https://www.powerpyx.com/gta-6-another-life-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "拿起手机，去查看汤米，再按提示把他抱起来安抚。",
+        "调高收音机的音量，跟着音乐和汤米跳舞。"
+      ]
+    },
+    {
+      "id": "m76",
+      "chapter": "4",
+      "title": "泳池时光",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "在泳池度过一天，留意派对邀请。",
+      "url": "https://www.powerpyx.com/gta-6-pool-day-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "泳池旁去吧台拿露西娅点的鸡尾酒，再回到她身边递饮料。",
+        "跟她一起散步，停留到对话结束。"
+      ]
+    },
+    {
+      "id": "s4-01",
+      "chapter": "4",
+      "title": "参加艾迪·阿科斯塔的派对",
+      "type": "支线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "在「泳池时光」期间认识艾迪；单独操作一位主角，按邀请去派对。",
+      "url": "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "去艾迪的派对，在电梯口与他见面。",
+        "对话会让你决定是否给 50,000 美元。这条分支里付出去的钱会被骗走，确认选项前看清金额。"
+      ]
+    },
+    {
+      "id": "m77",
+      "chapter": "4",
+      "title": "公务车",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "处理两位主角的新座驾。",
+      "url": "https://www.powerpyx.com/gta-6-company-cars-speak-to-the-concierge-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "在 Y 酒店大堂找礼宾员，进展厅和销售交谈，跟罗布去选车。",
+        "分两次为杰森和露西娅各选一辆，再开车和露西娅赛回 Y 酒店。自由活动时登记车辆走的是另一套流程。"
+      ]
+    },
+    {
+      "id": "m78",
+      "chapter": "4",
+      "title": "请个律师",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "去见律师亚伯·冈萨雷斯。",
+      "url": "https://www.powerpyx.com/gta-6-lawyer-up-meet-abe-gonzalez-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "先到楼里找桑迪，听完她的指引再上楼。",
+        "进入亚伯的办公室，完成这段会谈后任务结束。"
+      ]
+    },
+    {
+      "id": "m79",
+      "chapter": "4",
+      "title": "龙虎派对",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "在派对上为客人提供安保。",
+      "url": "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "开车跟上目标，取安德烈斯的订单并前往 Megamundo 办公室。",
+        "室内先后跟安德烈斯、佩特拉会合；取到无线电后按楼梯标记找纳瓦罗一家。",
+        "接上人后乘直升机离开，在指定停机坪落地。"
+      ]
+    },
+    {
+      "id": "m80",
+      "chapter": "4",
+      "title": "负重在肩",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "按委托送货；之后会出现双人约会的可选活动。",
+      "url": "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "先去船屋上层，再驾船去 Ajax 健身房，停在码头。",
+        "到前台报到，跟教练去储物柜换运动服，检查雷娜的背包。",
+        "按器械提示完成训练，到日光浴室找内特和他的计划，再继续跟踪健美队。"
+      ]
+    },
+    {
+      "id": "s4-02",
+      "chapter": "4",
+      "title": "来约会！",
+      "type": "支线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [
+        "m80"
+      ],
+      "note": "让两位主角一起去 Stockyard 的 Courtyard Bar，点一杯饮品。",
+      "url": "https://www.powerpyx.com/gta-6-its-a-date-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "与同伴到庭院酒吧，在吧台买一杯饮料。",
+        "可以留下跳舞；准备结束时从酒吧区域走回街上即可结算。"
+      ]
+    },
+    {
+      "id": "m81",
+      "chapter": "4",
+      "title": "拍/射",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "与德雷奎恩一起完成宣传片的拍摄。",
+      "url": "https://www.powerpyx.com/gta-6-photoshoot-shoot-a-promo-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "按任务给 Dimez 拍照，等目标改为追车后跟上德雷奎恩的车。",
+        "追到指定位置，把德雷奎恩救出来。"
+      ]
+    },
+    {
+      "id": "s4-03",
+      "chapter": "4",
+      "title": "烂司机！",
+      "type": "支线",
+      "character": "未标明",
+      "missable": true,
+      "requires": [
+        "m79"
+      ],
+      "note": "安德莉娅在派对之后联系主角。在「秀下肌肉」结束前处理她的委托。",
+      "url": "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
+      "cutoff": "m90",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "到搜索区域找费利佩，发现他后保持在追逐路线内。",
+        "追上后处理场景给出的选择，等任务结算。"
+      ]
+    },
+    {
+      "id": "m82",
+      "chapter": "4",
+      "title": "健美增肌",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "前往健身房，替拉乌尔结识新的联系人。",
+      "url": "https://www.powerpyx.com/gta-6-making-gainz-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "在健身房找到内特，按目标引起他的注意，再做卧推和动感单车的交互。",
+        "训练结束后出门与杰森会合，跟他进规划室。"
+      ]
+    },
+    {
+      "id": "m83",
+      "chapter": "4",
+      "title": "全是行李",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "杰森前往机场调查行李相关线索。",
+      "url": "https://www.powerpyx.com/gta-6-too-much-baggage-scope-out-the-airport-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "从停车场进办公室找奥马尔，把拖车接到行李牵引车后面。",
+        "到飞机旁取包，经过装卸区和安保办公室，到洗手间完成任务交互，再回来找奥马尔。"
+      ]
+    },
+    {
+      "id": "m84",
+      "chapter": "4",
+      "title": "“表”面功夫",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "跟德雷奎恩一起见俱乐部老板。",
+      "url": "https://www.powerpyx.com/gta-6-watch-it-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "跟德雷奎恩去 Cruda 停车场见表商，陪他走完交易。",
+        "离开现场后按顺序到 Nola、Doight d’Or，再跟上德雷奎恩。"
+      ]
+    },
+    {
+      "id": "m85",
+      "chapter": "4",
+      "title": "注射资金",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "露西娅探望内特，随后帮他的朋友办事。",
+      "url": "https://www.powerpyx.com/gta-6-cash-injections-hang-out-with-nate-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "上内特的车去交易点，打开后备箱开始现场段落。",
+        "追回他的车、解除通缉后，把人和车带去冰淇淋店。"
+      ]
+    },
+    {
+      "id": "m86",
+      "chapter": "4",
+      "title": "素人表演",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "和西斯科去找导演对质。",
+      "url": "https://www.powerpyx.com/gta-6-amateur-hour-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "到创伤病房的储物柜换装，驾驶弗朗西斯科的车去接人。",
+        "先在长椅等目标出现，完成车辆事件后等弗朗西斯科取钱。",
+        "送他到 Ajax 健身房后门，并把车停回他的车位。"
+      ]
+    },
+    {
+      "id": "m87",
+      "chapter": "4",
+      "title": "脏活累活",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "处理雷娜带来的问题。",
+      "url": "https://www.powerpyx.com/gta-6-dirty-work-deal-with-raina-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "在 Velvet Palm 旅馆挑一个能看见雷娜的观察点，拍一张目标照片。",
+        "收到继续拍摄或离开的选项后自行决定；离场与露西娅会合，再到泳池找内特。"
+      ]
+    },
+    {
+      "id": "m88",
+      "chapter": "4",
+      "title": "带小孩大冒险",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "杰森在夜总会替安德烈斯承担安保工作。",
+      "url": "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "带安德烈斯到 The Vault，先给他拿饮料、拍照，留意同桌人的点单。",
+        "他离席后到洗手间找人；把他带到停机坪，送进直升机完成护送。"
+      ]
+    },
+    {
+      "id": "m89",
+      "chapter": "4",
+      "title": "证据“弗”现",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "和德雷奎恩寻找勒索材料。",
+      "url": "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "随德雷奎恩到海星岛，进宅邸后去卧室找钥匙卡。",
+        "搭电梯到监控室，按场景交互复制资料。拷贝完成回电梯，最后搭快艇离开。"
+      ]
+    },
+    {
+      "id": "m90",
+      "chapter": "4",
+      "title": "秀下肌肉",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "替科德尔的团队搜集情报。",
+      "url": "https://www.powerpyx.com/gta-6-power-play-help-kordells-crew-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "在接待处打听科德尔，找到他后进楼搜索规划室的图纸。",
+        "完成路面任务标志后跟上队伍，撤离阶段按目标找车并脱离通缉。"
+      ]
+    },
+    {
+      "id": "m91",
+      "chapter": "4",
+      "title": "过个家家",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "跟进拉法的情况，帮助以前的熟人。",
+      "url": "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "从采石场到交易地点，用望远镜先辨认拉法的位置。",
+        "护送阶段会切到露西娅。留意新目标分别要你保护安德烈斯、接回拉法或跟住古斯塔沃。"
+      ]
+    },
+    {
+      "id": "m92",
+      "chapter": "4",
+      "title": "头版头条",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "帮助美金多姿准备首发派对。",
+      "url": "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "开场先测试灯光、分配 VIP 桌，再去确认 Maleek Rivers 和 KD 的安排。",
+        "拍照后找德雷奎恩接人，把客人带到舞池并腾出桌子，最后回现场看表演。"
+      ]
+    },
+    {
+      "id": "m93",
+      "chapter": "4",
+      "title": "贴脸监视",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "在游戏任务中使用杰森的无人机观察目标。",
+      "url": "https://www.powerpyx.com/gta-6-close-surveillance-spy-on-the-bodybuilders-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "让无人机飞到 The Calique，在屋顶找内特和弗朗西斯科。",
+        "跟到巷子辨认车辆，再进入公寓完成相机点位；监听后退出公寓，让无人机飞回面包车。"
+      ]
+    },
+    {
+      "id": "m94",
+      "chapter": "4",
+      "title": "配送方式",
+      "type": "主线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [],
+      "note": "杰森接下安德莉娅的差事。",
+      "url": "https://www.powerpyx.com/gta-6-delivery-method-help-andrea-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "从安检门去 TSS 办公室找接待员，在标记的电脑完成游戏交互后取回 U 盘。",
+        "疏散事件后到机场安保部门找有数据库权限的终端。第二次取回 U 盘后离场。"
+      ]
+    },
+    {
+      "id": "m95",
+      "chapter": "4",
+      "title": "团队建设",
+      "type": "主线",
+      "character": "露西娅",
+      "missable": false,
+      "requires": [],
+      "note": "露西娅加入科德尔的行动。",
+      "url": "https://www.powerpyx.com/gta-6-team-building-meet-kordell-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "跟科德尔去仓库，完成场内比赛。",
+        "回到科德尔的车上，前往 Riverbank，跟随他走完会面。"
+      ]
+    },
+    {
+      "id": "m96",
+      "chapter": "4",
+      "title": "全包餐",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "为团队准备餐饮车。",
+      "url": "https://www.powerpyx.com/gta-6-fully-catered-steal-a-catering-truck-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "找到任务指定的 Plane & Simple 餐车，核对标识后开去交货点。",
+        "领走现金并放入袋中，等收款目标完成。"
+      ]
+    },
+    {
+      "id": "m97",
+      "chapter": "4",
+      "title": "罪恶城国际机场行动",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "前面的各项筹备在机场行动中汇合。",
+      "url": "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "从货运站随内特和珍妮丝进场，再跟金库经理去网络终端。",
+        "检查酒箱后随队进入金库，按装卸目标把任务行李转运上飞机。",
+        "后段会多次切换目标。跟紧露西娅和飞机，追上卡车后先调查车厢，再去找劳尔。"
+      ]
+    },
+    {
+      "id": "m98",
+      "chapter": "4",
+      "title": "清清旧账",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "留意拉乌尔发来的硬盘消息。",
+      "url": "https://www.powerpyx.com/gta-6-tie-up-loose-ends-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "回看手机里瓦伦蒂娜关于硬盘存档的消息。等待期间可去做其他活动。",
+        "她再次联络时回到任务簿，跟进回电目标；在原地反复等待不是必需条件。"
+      ]
+    },
+    {
+      "id": "s4-04",
+      "chapter": "4",
+      "title": "钱就在这里……",
+      "type": "支线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [
+        "m97"
+      ],
+      "note": "根据亚斯马尼给出的消息，前往咖啡馆等下一条线索。",
+      "url": "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "到咖啡馆等目标车辆，依任务提示先跟安保车、再跟守卫。",
+        "完成金库段后摆脱通缉；这是开启后期金库玩法的一条可选任务。"
+      ]
+    },
+    {
+      "id": "m99",
+      "chapter": "4",
+      "title": "撞南墙",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "第四章的关键分界；进入前可以另存一份手动存档。",
+      "url": "https://www.powerpyx.com/gta-6-sunset-stop-by-the-front-desk-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "到码头登上劳尔的船屋，先搜索劳尔的下落。",
+        "和杰森逃到船边，上船后完成船上防守段。"
+      ]
+    },
+    {
+      "id": "m100",
+      "chapter": "4",
+      "title": "从零开始",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "完成本节，故事将进入第五章。",
+      "url": "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_4.shtml",
+      "steps": [
+        "到水上体育场找安德里娅，再去 Big House Storage。",
+        "在电梯处跟接待员上露台，随后依次跟随乔尔乔与达尔丹。"
+      ]
+    },
+    {
+      "id": "m101",
+      "chapter": "5",
+      "title": "有“机”可乘",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "两位主角取得一辆新车。",
+      "url": "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_5.shtml",
+      "steps": [
+        "在衣柜换装并见乔尔乔。飞去观察海岸警卫队基地，再按路线过桥，转去跟凯文会合。",
+        "乘船进基地后跟紧文尼，从格栅处抵达机库屋顶。",
+        "待机库门打开，按队伍提示登上直升机，完成撤离段。"
+      ]
+    },
+    {
+      "id": "m102",
+      "chapter": "5",
+      "title": "“自”意妄为",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "与杰森和露西娅一起制定新的计划。",
+      "url": "https://www.powerpyx.com/gta-6-taking-liberties-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_5.shtml",
+      "steps": [
+        "在顶层公寓找靠近健身房的房间，乔尔乔在水疗区。",
+        "等他起身离开，跟上楼去他的办公室，看完会谈。"
+      ]
+    },
+    {
+      "id": "m103",
+      "chapter": "5",
+      "title": "打包带狗",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "会见文尼，跟进有关货物的线索。",
+      "url": "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_5.shtml",
+      "steps": [
+        "上船后乘电梯去顶层甲板，寻找罗科。",
+        "按提示喂饼干，再将罗科抱到降落区，登直升机。"
+      ]
+    },
+    {
+      "id": "m104",
+      "chapter": "5",
+      "title": "罪恶城宝贝",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "回复马蒂亚的求助。",
+      "url": "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_5.shtml",
+      "steps": [
+        "跟马蒂亚走，等露西娅分散达尔丹的注意，再拿到任务钥匙。",
+        "返回马蒂亚处，乘电梯找车。送他到医院，进院后继续跟着他。"
+      ]
+    },
+    {
+      "id": "m105",
+      "chapter": "5",
+      "title": "野性荣耀行动",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "替团队找回重要货物。",
+      "url": "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_5.shtml",
+      "steps": [
+        "跟文尼到桥上，完成桥墩处的指定交互。上货船后让罗科带路找货柜。",
+        "按任务顺序穿过货柜、直升机和桥面控制区，随后目标转向水下通道。",
+        "进入海岸警卫队办公室后找卷帘门，飞到基地，守住任务货物。"
+      ]
+    },
+    {
+      "id": "m106",
+      "chapter": "5",
+      "title": "诚实的亚伯",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "与亚伯谈判，确认交易条件。",
+      "url": "https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_5.shtml",
+      "steps": [
+        "离开顶层公寓，去市中心找律师亚伯。",
+        "进办公室看完会谈，出门后恢复自由活动。"
+      ]
+    },
+    {
+      "id": "m107",
+      "chapter": "5",
+      "title": "未竟之事",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "在接受亚伯的提议之前，可以先收尾待办并留档。",
+      "url": "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_5.shtml",
+      "steps": [
+        "这是进入结局前整理存档的机会。想先做支线、收集或体验其他选择，可以另存一个手动档。",
+        "打开元交向 Lucreatia 律所支付 150,000 美元。短信提到的 200 万家庭储蓄并非开启结局的门槛。"
+      ]
+    },
+    {
+      "id": "m108",
+      "chapter": "5",
+      "title": "保护性拘留",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "杰森与露西娅一起完成最后阶段的行动。",
+      "url": "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_5.shtml",
+      "steps": [
+        "去顶层公寓完成台球互动，再到交接点坐长椅。回去见达尔丹后目标会转向拘留区。",
+        "在警局内随标记从楼梯、东出口和军械库辗转撤离，再为同伴清出到仓库的路线。",
+        "后段留意 NOOSE 和杰森的位置提示，双方会合后推进结尾。"
+      ]
+    },
+    {
+      "id": "m109",
+      "chapter": "5",
+      "title": "路的尽头",
+      "type": "主线",
+      "character": "露西娅、杰森",
+      "missable": false,
+      "requires": [],
+      "note": "进入故事的终章任务。",
+      "url": "https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/",
+      "catalogUrl": "https://www.gamersky.com/handbook/202611/2252542_5.shtml",
+      "steps": [
+        "选好装备后到乔尔乔办公室，用电脑推进目标。直升机出现时配合搭档，返回办公室取硬盘。",
+        "切回杰森后沿电梯井到车库，在瓦砾旁与露西娅互动。两人一起到车库对侧，借蓝车爬出去。",
+        "离开大楼后去卡尔家，再一路往南开到 Fleming Key。停车后出现影响结局的最终选择。"
+      ]
+    },
+    {
+      "id": "yago-race",
+      "chapter": "3",
+      "title": "参加街头竞速",
+      "type": "支线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [
+        "m45"
+      ],
+      "note": "完成「罪犯之选」后，参加亚戈任务线的第一场街头竞速。",
+      "url": "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/",
+      "steps": [
+        "去街头赛集合点，根据赛事提示选择参赛车辆。",
+        "跑过所有检查点并过终点，回到自由活动后再查看亚戈的新邀约。"
+      ]
+    },
+    {
+      "id": "yago-mentor",
+      "chapter": "3",
+      "title": "指导亚戈",
+      "type": "支线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [
+        "yago-race"
+      ],
+      "note": "参加街头竞速后，等几个游戏日再留意消息；亚戈在小哈瓦那餐厅等你。",
+      "url": "https://www.powerpyx.com/gta-6-bumper-to-bumper-mentor-yago-walkthrough/",
+      "steps": [
+        "带亚戈去改装店，依次装上指定调校与氮气套件。",
+        "到车队会合并跑完比赛，摆脱追踪后返回聚会点。"
+      ]
+    },
+    {
+      "id": "billy-mall",
+      "chapter": "3",
+      "title": "比利的商场差事",
+      "type": "支线",
+      "character": "杰森、露西娅",
+      "missable": false,
+      "requires": [
+        "s2-03"
+      ],
+      "note": "完成比利在盖尔霍恩港的委托后，第三章会收到新邀约。独自前往大洋海滩会合。",
+      "url": "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/",
+      "steps": [
+        "跟比利进商场，从珠宝店入口进入任务区，完成店内目标。",
+        "跟比利走到面包车后方，坐进后厢完成撤离。"
+      ]
+    },
+    {
+      "id": "bret-hunt",
+      "chapter": "2",
+      "title": "去见布雷特",
+      "type": "支线",
+      "character": "杰森",
+      "missable": false,
+      "requires": [
+        "m40"
+      ],
+      "note": "筹集迁居资金期间，用杰森留意布雷特发来的短信，开启他的狩猎委托。",
+      "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+      "steps": [
+        "第二章「咖啡小憩」后，在筹集搬家资金期间留意布雷特的短信，到小屋找他。",
+        "坐卡车进林区，沿界面的气味轨迹前进，用望远镜或瞄准镜先完成观察。",
+        "完成狩猎后把鹿放进卡车，回小屋卸在处理区才会结算。"
+      ]
+    },
+    {
+      "id": "drequan-gift",
+      "chapter": "4",
+      "title": "领取德雷奎恩的礼物",
+      "type": "支线",
+      "character": "杰森、露西娅",
+      "missable": false,
+      "requires": [
+        "m81"
+      ],
+      "note": "拍完宣传片后过几个游戏日，等德雷奎恩来信，再按标记领取赛车摩托。",
+      "url": "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/",
+      "steps": [
+        "接到礼物提示后，去喷漆店后面的小巷取车。",
+        "目标是 KD 的 SFB 1000 摩托。拿到后可以自留或出售。"
+      ]
+    }
+  ]
+}

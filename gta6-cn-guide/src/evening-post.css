@@ -1,0 +1,42 @@
+/* A compact broadsheet with a single accent ink and an uncoated paper ground. */
+.paper-page{max-width:980px;margin:0 auto;padding:24px 0 45px}
+.paper-toolbar,.paper-foot-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.paper-toolbar{margin:0 0 16px}.paper-back,.paper-foot-actions{font-size:14px;color:var(--muted)}
+.paper-editions{margin-left:auto;display:flex;border:1px solid var(--edge);padding:3px;border-radius:6px}
+.paper-editions a{padding:4px 12px;border-radius:3px;font-size:14px}
+.paper-editions [aria-current]{background:#405047;color:#fff}
+.paper-foot-actions{margin-top:17px;justify-content:space-between}.paper-foot-actions button{padding:0}
+.evening-issue{color-scheme:light;--print:#22231d;--red:#922a26;--line:#aca38b;color:var(--print);background:#f4efdf;padding:clamp(19px,4.3vw,55px);border-top:5px solid var(--red);box-shadow:0 10px 38px #0005;font-family:"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif}
+.evening-issue small{color:#686354}
+.paper-mast{border-top:2px solid var(--print);padding:16px 0 14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.paper-english{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:clamp(12px,1.65vw,19px);letter-spacing:.27em}
+.paper-brand h1{color:var(--print);font-size:clamp(48px,8.7vw,100px);line-height:1.08;letter-spacing:.045em;font-weight:900;margin:3px 0 0}
+.paper-imprint{display:flex;align-items:center;gap:12px;color:var(--red);text-align:left;font:700 12px/1.35 Georgia,serif;letter-spacing:.09em}
+.paper-imprint b{border:3px double var(--red);font:900 36px/1.22 "SimSun",serif;padding:0 4px}
+.paper-dateline,.paper-colophon,.paper-lead figcaption,.paper-diary-head,.paper-counts,.paper-diary li{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.paper-dateline{border-top:4px double var(--print);border-bottom:1px solid var(--print);padding:7px 0;font:600 13px/1.4 "Microsoft YaHei",sans-serif}
+.paper-dateline b{color:var(--red)}.paper-columns{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(170px,1fr);margin-top:24px;gap:24px}
+.paper-kicker{font:700 14px/1.45 "Microsoft YaHei",sans-serif;color:var(--red);margin:0 0 9px}
+.paper-lead h3{font-size:clamp(32px,4.4vw,54px);line-height:1.17;letter-spacing:-.04em;margin:0 0 12px;overflow-wrap:anywhere}
+.paper-deck,.paper-aside p,.paper-aside li{font-size:16px;line-height:1.65}
+.paper-lead figure{margin:18px 0 0}.paper-lead figure img{display:block;width:100%;height:auto;max-height:310px;object-fit:cover}
+.paper-lead figcaption{border-bottom:1px solid var(--line);padding:6px 0;font:12px/1.5 "Microsoft YaHei",sans-serif;color:#625e52}
+.paper-aside{border-left:1px solid var(--line);padding-left:21px}
+.paper-aside section+section{border-top:1px solid var(--line);padding-top:13px;margin-top:15px}
+.paper-counts{justify-content:flex-start;gap:24px}.paper-counts b,.paper-counts span{display:block}
+.paper-counts b{font:700 clamp(32px,3.7vw,48px)/1 Georgia,serif}.paper-counts span{font:12px/1.5 "Microsoft YaHei",sans-serif;color:#625e52;margin-top:5px}
+.paper-side-lead,.paper-next strong{font-weight:bold;font-size:20px!important}.paper-aside ul{padding-left:19px;margin:5px 0}
+.paper-aside small{font-size:12px}.paper-next p{color:#625e52}
+.paper-diary{border-top:3px double var(--print);margin-top:22px;padding-top:10px}
+.paper-diary-head h2{font-size:22px;font-weight:800}.paper-diary-head small,.paper-diary li small{font:12px/1.4 "Microsoft YaHei",sans-serif}
+.paper-diary ol{padding:0;margin:6px 0 0;list-style:none}.paper-diary li{border-top:1px solid #ccc4ae;padding:7px 0;justify-content:start;font-size:16px}
+.paper-diary li time{font:italic 15px Georgia,serif;color:var(--red);min-width:46px}.paper-diary li small{margin-left:auto;white-space:nowrap}
+.paper-diary>p{color:#625e52;margin:8px 0 0}.paper-colophon{border-top:2px solid var(--print);margin-top:20px;padding-top:7px;font:12px/1.5 "Microsoft YaHei",sans-serif}
+@media(max-width:650px){
+ .paper-page{padding-top:16px}.paper-toolbar{gap:7px}.paper-toolbar .btn{padding:7px 9px;font-size:13px}.paper-editions a{padding:4px 6px;font-size:12px}
+ .paper-imprint span{display:none}.paper-imprint b{font-size:29px}.paper-brand h1{font-size:clamp(48px,12vw,72px)}
+ .paper-columns{display:block;margin-top:16px}.paper-aside{border:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+ .paper-aside section,.paper-aside section+section{border-top:1px solid var(--line);padding-top:10px;margin:0}.paper-aside section:last-child{grid-column:1/-1}
+ .paper-dateline{font-size:11px}.paper-aside p,.paper-aside li,.paper-deck{font-size:15px}.paper-counts{gap:16px}.paper-kicker{font-size:13px}
+ .paper-colophon{font-size:10px}.paper-diary{margin-top:16px}
+}

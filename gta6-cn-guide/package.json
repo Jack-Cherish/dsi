@@ -1,0 +1,16 @@
+{
+  "name": "leonida-field-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node start-local.mjs",
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "html2canvas": "1.4.1"
+  }
+}
