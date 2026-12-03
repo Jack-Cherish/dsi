@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "presets": {
+    "balanced": { "label": "综合优先", "commute": 45, "rent": 35 },
+    "commute": { "label": "通勤优先", "commute": 55, "rent": 25 },
+    "budget": { "label": "省钱优先", "commute": 30, "rent": 50 }
+  },
+  "noBudgetCommute": 80,
+  "defaultCommuteLimitMinutes": 60,
+  "commuteCurve": [[0, 1], [0.5, 0.9], [0.8, 0.7], [1, 0.45]],
+  "rentCurve": [[0, 1], [0.7, 1], [0.85, 0.85], [1, 0.55]],
+  "information": {
+    "route": 6,
+    "quote": 4,
+    "photos": 5,
+    "fresh": 5,
+    "interiorPhotos": 5,
+    "wellceeGallery": 3
+  },
+  "freshness": {
+    "week": 5,
+    "month": 3,
+    "twoMonths": 1
+  },
+  "tieBreak": {
+    "default": ["commute", "rent"],
+    "budgetFirst": ["rent", "commute"]
+  },
+  "hardFilters": {
+    "maxListingAgeDays": 90,
+    "requireLocation": true
+  },
+  "dedupe": {
+    "rentTolerance": 0.05
+  }
+}

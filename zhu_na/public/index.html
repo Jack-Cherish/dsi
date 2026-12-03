@@ -1,0 +1,139 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f0e8"><title>住哪站 · 北京租房</title><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/leaflet.css"><script src="/leaflet.js" defer></script><script src="/map.js" defer></script><script src="/app.js" defer></script></head>
+<body>
+<div id="launch" class="launch" hidden aria-hidden="true"><div class="launch-word"><span class="seal">住</span>住哪站</div><div class="launch-track"></div></div>
+<div id="splash" class="splash" aria-label="住哪站正在载入">
+  <div class="splash-stage">
+    <svg class="splash-map" viewBox="0 0 640 400" role="img" aria-label="北京环路示意与从家到公司的通勤轨迹">
+      <defs><mask id="splashRouteMask" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="400">
+        <path class="splash-route-reveal" pathLength="1" d="M218 286C262 288 258 222 314 214S386 174 438 130" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+      </mask></defs>
+      <g class="splash-roads" fill="none" stroke="currentColor">
+        <rect x="78" y="48" width="484" height="308" rx="88" transform="rotate(-4 320 202)"/>
+        <rect x="146" y="98" width="348" height="218" rx="64" transform="rotate(3 320 207)"/>
+        <rect x="214" y="144" width="214" height="126" rx="44"/>
+        <path d="M320 18v364M34 212h572M108 96l424 232M526 92L118 300"/>
+      </g>
+      <g class="splash-stations" fill="currentColor">
+        <circle cx="320" cy="144" r="3"/><circle cx="320" cy="270" r="3"/>
+        <circle cx="214" cy="207" r="3"/><circle cx="428" cy="207" r="3"/>
+        <circle cx="184" cy="145" r="2.5"/><circle cx="466" cy="255" r="2.5"/>
+      </g>
+      <g class="splash-labels">
+        <text x="88" y="38">五环</text><text x="590" y="202" transform="rotate(-90 590 202)">四环</text><text x="250" y="336">三环</text>
+      </g>
+      <path class="splash-route" d="M218 286C262 288 258 222 314 214S386 174 438 130" mask="url(#splashRouteMask)"/>
+      <g class="splash-pin splash-pin-start" transform="translate(218 286)">
+        <circle class="pin-halo" r="15"/>
+        <circle class="pin-disc" r="9"/>
+        <circle class="pin-hole" r="3"/>
+      </g>
+      <g class="splash-pin splash-pin-end" transform="translate(438 130)">
+        <circle class="pin-halo" r="18"/>
+        <circle class="pin-disc" r="10"/>
+        <circle class="pin-hole" r="3.4"/>
+      </g>
+    </svg>
+    <div class="splash-copy">
+      <p class="splash-kicker">BEIJING · COMMUTE ATLAS</p>
+      <p class="splash-word"><span class="splash-seal">住</span>住哪站</p>
+      <p class="splash-lead">把通勤时间，放进找房的坐标里。</p>
+    </div>
+    <button type="button" id="splashSkip" class="splash-skip">跳过</button>
+    <noscript><span class="noscript-splash">住哪站需要启用 JavaScript 才能加载地图和房源。</span></noscript>
+  </div>
+</div>
+<header class="site-head"><div class="mast"><a class="brand" href="#top"><span class="seal" aria-hidden="true">住</span><span class="brand-name">住哪站<small>ZHU NA ZHAN</small></span></a>
+<nav aria-label="页面导航"><a href="#top">首页</a><a href="#demand">通勤匹配</a><a href="#listings">房源列表</a></nav><a class="nav-action" href="#demand">找房需求 ↗</a></div></header>
+<main id="top"><section class="atlas-hero" aria-labelledby="homeHeading">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+  <p class="eyebrow"><span class="dot" aria-hidden="true"></span>北京 · 通勤租房</p>
+  <h1 id="homeHeading">住哪站<span class="hero-dot">.</span></h1>
+  <p class="hero-role">通勤时间<span class="sep" aria-hidden="true"></span>月租预算<span class="sep" aria-hidden="true"></span>房源实拍</p>
+  <p class="hero-lead">选好上班地点，填入时间和预算，看看哪些房源适合你的日常。</p>
+  <div class="hero-actions"><a href="#demand" class="atlas-button dark">填写租房需求 ↓</a><a href="#listings" class="atlas-button">浏览房源</a></div>
+  <ul class="hero-meta"><li>北京市</li><li>地铁通勤</li><li><span class="status-dot" aria-hidden="true"></span><span id="atlasCount">本机房源库</span></li></ul>
+</div>
+<div class="hero-visual feature-frame">
+  <figure class="listing-feature" aria-roledescription="轮播" aria-label="北京房源实拍">
+    <a class="feature-slide" href="https://www.xiaohongshu.com/search_result/6b0e92e0000000002100cab8?xsec_token=AByYos_yWAbtL0Q8a2Ms2rekzRHj1T1SAuhp53lmu7oGw=&amp;xsec_source=" target="_blank" rel="noreferrer">
+      <img src="/photos/71122fa45543092c28de5da052ad2bf4b6b96dc68871e9ccb134ebeb253f0f7d.webp" width="1440" height="1080" alt="窗前圆桌、纸灯和浅绿色沙发" fetchpriority="high">
+      <span class="feature-caption">西二旗 · 燕尚园<span class="cover-source">小红书原帖 ↗</span></span>
+    </a>
+    <a class="feature-slide" hidden href="https://www.douban.com/group/topic/507071395/" target="_blank" rel="noreferrer">
+      <img src="/photos/8149cc71a41877ec1b85f24c3eafbfa1e95be78d017edadaa3e09ee6ce7322a4.jpg" width="1280" height="964" alt="阳光照进木地板卧室和窗边的单椅">
+      <span class="feature-caption">龙泽 · 龙泽苑东区<span class="cover-source">豆瓣原帖 ↗</span></span>
+    </a>
+    <a class="feature-slide" hidden href="https://www.xiaohongshu.com/search_result/6afae1f60000000022038b9e?xsec_token=ABUheoXUFGbyCGWBmZJ2gsUbyzVZTYa2744nry8HdMIDo=&amp;xsec_source=" target="_blank" rel="noreferrer">
+      <img src="/photos/529d599e7cdffd5fbc0d4332c278607386905fd82fb4cd2ea3760340404734ab.webp" width="1441" height="1080" alt="带弧形镜和黑白织物的起居空间">
+      <span class="feature-caption">旧鼓楼大街 · 胡同住宅<span class="cover-source">小红书原帖 ↗</span></span>
+    </a>
+    <a class="feature-slide" hidden href="https://www.xiaohongshu.com/search_result/6ad2f19a000000001c02d3bf?xsec_token=ABL6diqZiaXzE20uwdLJywp3u-LqKeGD-02MHR1hiv-WQ=&amp;xsec_source=" target="_blank" rel="noreferrer">
+      <img src="/photos/78e8a6e6823deee856c74c132a534c248b18119a4d9d5558f9cdb0b130bac538.webp" width="1280" height="960" alt="明黄色沙发、靠窗的床和白色书架">
+      <span class="feature-caption">安德里路 · 东二环<span class="cover-source">小红书原帖 ↗</span></span>
+    </a>
+    <div class="feature-controls" role="group" aria-label="照片切换" hidden>
+      <button type="button" data-turn="-1" aria-label="上一张">‹</button>
+      <span class="feature-count">1 / 4</span>
+      <button type="button" data-turn="1" aria-label="下一张">›</button>
+      <button type="button" class="feature-play" aria-label="暂停轮播">Ⅱ</button>
+    </div>
+  </figure>
+  <div class="feature-actions"><button type="button" id="posterMap">地图选点</button><button type="submit" form="demand" id="posterMatch">按需求匹配</button></div>
+</div></div>
+</section>
+<div class="rent-layout"><div class="preferences">
+<form id="demand" class="demand search-card">
+<div class="demand-head"><h2>通勤找房</h2><button type="button" class="link" id="example">填入示例</button></div>
+<div class="criteria quick-fields">
+<div class="destination"><label for="dest">通勤目的地</label><div class="dest-input"><input id="dest" name="dest" list="stations" maxlength="80" value="西二旗站" placeholder="地铁站名称，或点「地图选点」搜索公司、学校、小区"><button type="button" id="openMap" class="map-button">地图选点</button></div><datalist id="stations"></datalist></div>
+<label>单程上限（分钟）<input id="minutes" type="number" min="1" max="240" value="45" placeholder="不限"></label>
+<div class="price-range"><span class="field-label">月租区间（元）</span><div class="range-inputs"><input id="rentMin" type="number" min="0" max="999999" placeholder="最低" aria-label="月租最低（元）"><span>–</span><input id="rentMax" type="number" min="0" max="999999" placeholder="最高" aria-label="月租最高（元）"></div></div>
+<label>排序偏好<select id="priority"><option value="balanced" data-commute="45" data-rent="35">综合优先</option><option value="commute" data-commute="55" data-rent="25">通勤优先</option><option value="budget" data-commute="30" data-rent="50">省钱优先</option></select></label>
+<button class="primary" id="matchRun" type="submit">按需求匹配</button>
+</div>
+<section id="savedPlace" hidden aria-label="地图选定的目的地">
+  <div class="place-label"><small>已选通勤目的地</small><strong id="savedPlaceLabel"></strong><small id="savedCoords"></small></div>
+  <div id="placePreview" aria-label="已选目的地位置图，点击可更改目的地"></div>
+</section>
+<details id="extraFilters"><summary>更多租房条件<span id="chosenFilters"></span></summary><div class="criteria extra-fields">
+<label>租住方式<select id="tenancy"><option value="">不限</option><option>合租</option><option>整租</option></select></label>
+<label>性别要求<select id="gender"><option value="">无限制</option><option value="female">只看女生</option></select></label>
+<label>独立卫生间<select id="bath"><option value="">不需要</option><option value="private">需要独立卫生间</option></select></label>
+
+<label>通勤计算<select id="mode"><option value="local">北京地铁估算</option><option value="amap">高德公交导航</option></select></label>
+<label id="keyField" hidden>高德 Web 服务 Key<input type="password" id="amapKey" autocomplete="off" placeholder="已配置环境变量可留空"></label>
+</div>
+</details>
+<section class="weight-preview" aria-labelledby="weightsTitle">
+  <div class="weight-head"><h3 id="weightsTitle">本次匹配权重</h3><small>满分 100 分</small></div>
+  <dl class="weights" aria-live="polite" aria-atomic="true">
+    <div><dt>通勤</dt><dd id="commuteWeight">45 分</dd></div>
+    <div><dt>月租</dt><dd id="rentWeight">35 分</dd></div>
+    <div><dt>定位依据</dt><dd>6 分</dd></div>
+    <div><dt>报价依据</dt><dd>4 分</dd></div>
+    <div><dt>房源配图</dt><dd>5 分</dd></div>
+    <div><dt>信息时效</dt><dd>5 分</dd></div>
+  </dl>
+  <details id="previewRules"><summary>如何计分和处理同分</summary><div id="previewRuleText"></div></details>
+</section>
+<div class="demand-foot"><small id="modeHelp">按地铁路网估算到站时间，包含步行、候车和换乘。</small></div>
+</form>
+
+<div id="status" class="job-status" aria-live="polite"></div>
+</div><div class="listing-workspace" id="listings"><section class="results">
+<div class="workbench-switch" role="group" aria-label="切换房源列表和地图"><button type="button" data-pane="list" aria-pressed="true">房源列表</button><button type="button" data-pane="map" aria-pressed="false">地图</button></div>
+<div class="results-side"><div class="sectionhead"><div><div class="eyebrow">已保存到本机</div><h2><span id="resultTitle">房源线索</span> <span id="count">0</span></h2></div><button type="button" id="export" class="export">导出 CSV</button></div>
+<div class="match-summary" id="summary" aria-live="polite" hidden></div><button type="button" id="clearMatch" class="link" hidden>查看全部线索</button><div class="filters"><div class="tabs" aria-label="按平台筛选"><button data-source="all" aria-pressed="true">全部</button><button data-source="wellcee" aria-pressed="false">Wellcee</button><button data-source="douban" aria-pressed="false">豆瓣</button><button data-source="xhs" aria-pressed="false">小红书</button></div><label class="budget">月租上限 <input id="budget" type="number" min="1" placeholder="不限" aria-label="月租上限（元）"></label></div>
+<div class="find"><input type="search" id="search" placeholder="在已存线索中查地点、户型或关键词" aria-label="搜索已存线索"><select id="kind" aria-label="线索类型"><option value="">全部类型</option><option>出租线索</option><option>原文标为已租</option></select></div>
+<div id="list" aria-live="polite"></div>
+</div>
+<aside class="results-map" aria-label="房源落点地图区域">
+<section id="matchMapWrap" class="match-map-wrap" hidden aria-label="匹配结果地图"><div class="match-map-head"><h3>房源落点</h3><small id="matchMapNote">圆点为入围房源，蓝色图钉为通勤目的地</small></div><div id="matchMap"></div></section>
+<div class="map-placeholder"><span class="eyebrow">COMMUTE MAP</span><strong>匹配后，在这里看房源落点</strong><p>蓝色图钉是通勤目的地，彩色圆点是入围房源。没有坐标的线索会按附近地铁站近似显示。</p></div>
+</aside>
+</section></div></div></main><dialog id="mapDialog" aria-labelledby="mapTitle"><div class="map-head"><h2 id="mapTitle">选择通勤目的地</h2><button id="closeMap" type="button" class="link">关闭地图</button></div>
+<form id="mapSearch"><label for="mapQuery">搜索地点</label><input id="mapQuery" list="stations" placeholder="地铁站、公司、学校或小区，例如：百度科技园"><button class="map-button">定位</button></form>
+<div id="placeResults" class="place-results" hidden aria-live="polite"></div>
+<div class="picked-status" id="pickedText" aria-live="polite">点击地图选择目的地，也可以搜索地铁站。</div><div id="placeMap" aria-label="北京地图，可拖动和缩放"></div>
+<small id="tileStatus" aria-live="polite"></small><div class="map-bottom"><button id="usePoint" class="primary" disabled>完成选点</button></div></dialog></body></html>

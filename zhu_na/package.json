@@ -1,0 +1,19 @@
+{
+  "name": "nearby-rent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "北京昌平租房线索本地工作台",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs --open"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "leaflet": "1.9.4",
+    "node-html-parser": "7.0.1",
+    "playwright-core": "1.65.1"
+  }
+}
